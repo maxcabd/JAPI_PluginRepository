@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ExtraCharacterSelectParam version="2" layout="bottom-custom-row">
-  <Slots>
-    <!-- Example: stock Jonathan in bottom-row anchor 62; uses the included expanded CSEL layout. -->
-    <Slot id="example_jonathan" characterId="0x11" index="62">
-      <Portrait source="1jnt01" />
-    </Slot>
-  </Slots>
+<!-- Example (version 3): one new character, 9jnt01, made from Jonathan.
+     Each code here must also be in data/spc/characode.bin.xfbin and data/spc/duelPlayerParam.xfbin.
+     Slots follow characode order on the bottom row; Stands and horses don't get a slot. -->
+<ExtraCharacterSelectParam version="3">
+  <Characters>
+    <Character code="9jnt01" fighterType="hamon" portrait="1jnt01" />
+  </Characters>
 </ExtraCharacterSelectParam>

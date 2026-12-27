@@ -1,5 +1,5 @@
 {
-   "manifest_version": 9,
+   "manifest_version": 10,
    "games": {
       "ASBR": [
          {
@@ -70,10 +70,10 @@
          },
          {
             "name": "ASBR Extra Character Slots",
-            "author": "Debura",
+            "author": "dei",
             "guid": "ASBRExtraSlots",
-            "version": "1.0.0",
-            "description": "XML-driven character slots; no INI required",
+            "version": "1.1.0",
+            "description": "XML-driven character slots; slots follow characode order (version 3 config); no INI required",
             "url": "https://github.com/maxcabd/JAPI_PluginRepository/raw/refs/heads/main/plugins/ASBRExtraSlots.dll",
             "source_url": "",
             "lazy_load": false,
